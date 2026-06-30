@@ -1,0 +1,22 @@
+{
+  "data": {
+    "asset": {
+      "id": "05c78f02-8c57-4c8b-bf5f-1c4bcb51bd6a",
+      "name": "raw_orders"
+    },
+    "batch_definition": {
+      "id": "19d2f157-e92c-420d-9cce-609fa30f9d24",
+      "name": "orders_batch"
+    },
+    "datasource": {
+      "id": "438f1e15-ba48-45dd-984f-051d6c492456",
+      "name": "orders_source"
+    }
+  },
+  "id": "6090f1b0-4df1-4781-85fb-317757b18189",
+  "name": "orders_validation",
+  "suite": {
+    "id": "19957293-7f33-4eaf-98c6-4d2c4b88e31c",
+    "name": "raw_orders_suite"
+  }
+}

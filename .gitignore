@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# DuckDB database file (too large / regenerable from CSVs)
+data/*.duckdb
+
+# Raw CSVs (large, available on Kaggle)
+data/*.csv
+
+# dbt
+olist_dbt/target/
+olist_dbt/logs/
+olist_dbt/dbt_packages/
+
+# Great Expectations
+great_expectations/uncommitted/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+
+# Great Expectations - validation run results (not config)
+gx/uncommitted/
+logs/

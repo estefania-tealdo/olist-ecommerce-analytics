@@ -1,0 +1,22 @@
+{
+  "data": {
+    "asset": {
+      "id": "d04b4166-3f65-4815-b7c6-ea3831c8120a",
+      "name": "raw_order_items"
+    },
+    "batch_definition": {
+      "id": "33b6f198-b2a4-4130-9271-01fd6182cfdf",
+      "name": "items_batch"
+    },
+    "datasource": {
+      "id": "126eed1b-b36b-4715-809c-7232846abb84",
+      "name": "items_source"
+    }
+  },
+  "id": "4b4d19e9-322f-43d7-86c6-97084c24be68",
+  "name": "items_validation",
+  "suite": {
+    "id": "a8e0608c-c2b5-4778-8b34-5fe5220155b8",
+    "name": "raw_order_items_suite"
+  }
+}

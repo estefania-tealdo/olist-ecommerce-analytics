@@ -1,0 +1,49 @@
+{
+  "expectations": [
+    {
+      "id": "3dcbfd0e-945d-45c2-83fd-3583890240da",
+      "kwargs": {
+        "column": "order_id"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "fe2d4652-ac9c-498f-b232-6b8bf44a3817",
+      "kwargs": {
+        "column": "price"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "e855fe0a-3ef4-4a2b-87cb-511d7f2efefe",
+      "kwargs": {
+        "column": "price",
+        "max_value": 10000.0,
+        "min_value": 0.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_between"
+    },
+    {
+      "id": "8abd5300-e9cf-4890-ab94-5960567e7862",
+      "kwargs": {
+        "max_value": 130000,
+        "min_value": 100000
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_table_row_count_to_be_between"
+    }
+  ],
+  "id": "a8e0608c-c2b5-4778-8b34-5fe5220155b8",
+  "meta": {
+    "great_expectations_version": "1.8.1"
+  },
+  "name": "raw_order_items_suite",
+  "notes": null
+}
